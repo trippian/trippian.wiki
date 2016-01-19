@@ -7,7 +7,7 @@ Welcome to the trippian wiki!
 
 ## Add wiki sub-module 
 
-Ref[INCLUDING A GITHUB WIKI IN A REPOSITORY AS A SUBMODULE](http://brendancleary.com/2013/03/08/including-a-github-wiki-in-a-repository-as-a-submodule/)
+Ref [INCLUDING A GITHUB WIKI IN A REPOSITORY AS A SUBMODULE](http://brendancleary.com/2013/03/08/including-a-github-wiki-in-a-repository-as-a-submodule/)
 
 ```bash
 git submodule add https://github.com/trippian/trippian.wiki.git docs
@@ -20,4 +20,3 @@ cd..
 git submodule update 
 
 ```
--test
