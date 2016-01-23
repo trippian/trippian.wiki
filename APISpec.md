@@ -69,7 +69,7 @@
 - object MUST have the userId for the trippee making an inquiry
 - send object with all inquiry information
 
-### PUT /api/inquiry/:inquiryId <?accept=true> <?reject=true>
+### PUT /api/inquiry/:inquiryId <?accept=true> <?accept=false>
 - URL encoded PUT request
 - send object with all update parameters
 - if accept=true is passed it, user can accept the inquiry
