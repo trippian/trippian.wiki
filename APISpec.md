@@ -48,14 +48,17 @@
 - send object with all trip information key value pairs
 - Creates trip in DB and relationship between user and trip
 
-### PUT /api/trips/:tripId
+### PUT /api/trip/:tripId
 - URL encoded PUT request
 - send object with all trip information that needs to be updated
 - Updates trip information base
 
-### PUT /api/trips/:tripId <?voteType=UPVOTE or DOWNVOTE>
+### PUT /api/trip/:tripId <?voteType=UPVOTE or DOWNVOTE>
 - send userId
 - Create voteType relationship between user and tripId 
+
+### DELETE /api/trip/:tripId
+- deletes trip
 
 ## Inquiries
 ### GET /api/inquiry/:userId
