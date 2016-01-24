@@ -1,47 +1,73 @@
-# Trippian API Specificationss
+# Trippian API Specifications
 
 ## Users
 ### GET /api/user/:userId
 - returns trippian/trippee profile information
 
-### GET /api/trippian?popular=true
+`curl -X GET http://localhost:4000/api/user/8`
+
+### GET /api/trippian?cat=popular
 - returns top 10 popular trippians
+
+`curl -X GET http://localhost:4000/api/trippian?cat=popular`
 
 ### DELETE /api/user/:userId
 - deletes the user and all their relationships
+
+`curl -X DELETE http://localhost:4000/api/8`
+
+** DO NOT TEST: it works!
 
 ### PUT /api/user/:userId
 - URL encoded: send object with all parameters to update
 - Updates and return user
 - Used to update trippee to trippian
-- If you want to update a trippee to a trippian send a post request with {trippian:true}
+- If you want to update a trippee to a trippian send a post request with ?cat=trippian
 
+become a trippian: `curl -X PUT http://localhost:4000/api/user/8?cat=trippian`
+
+edit a user: `curl -X PUT -d "location=San Francisco, CA&slogan=I love makersquare&website=www.ycube.com&shortBio=I like to eat" http://localhost:4000/api/user/8`
 ## Destinations
 
-### GET /api/destination?popular=true or ?q=<location name>
+### GET /api/destination?cat=popular or ?q=<location name>
 - Returns top 10 destinations when popular=true
 - When you send q=locationName, sends back the destination with some popular trips
+
+for popular destinations: `curl -X GET http://localhost:4000/api/destination?cat=popular`
+
+to query a location by location name: `curl -X GET http://localhost:4000/api/destination?q=Beijing`
 
 ### GET /api/destination/:destinationId
 - get destination information
 
+`curl -X GET http://localhost:4000/api/destination/20`
+
 ### POST /api/destination 
 - URL encoded POST request
-- send parameters: destinationName, destinationDescription, whyVist, destinationImage
+- send parameters: destinationName, destinationDescription, whyVisit, destinationImage
 - returns created destination with id and empty popularTrips property
+
+`curl -X POST -d "destinationName=San Francisco, CA&destinationDescription=a cool city&whyVisit=there is a lot of historical sites!&destinationImage=http://lorempixel.com/400/200/" http://localhost:4000/api/destination`
 
 ### PUT /api/destination/:destinationId
 - URL encoded PUT request
 - send parameters to update
 - returns updated destination
 
+`curl -X PUT -d "whyVisit=it is a great place" http://localhost:4000/api/destination/20`
+
 ### DELETE /api/destination/:destinationId
 - deletes destination
+
+`curl -X DELETE http://localhost:4000/api/destination/20`
+** DO NOT TEST: it works!
 
 ## Trips
 
 ### GET /api/trip/:tripId
 - returns all trip information with associated user Info
+
+`curl -X GET http://localhost:4000/api/trip/40`
 
 ### POST /api/trip/:userId
 - URL encoded POST request
@@ -78,3 +104,4 @@
 - delete inquiry
 - called when trippee cancels the inquiry
 
+## User Ratings
