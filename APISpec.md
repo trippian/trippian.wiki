@@ -47,7 +47,7 @@ to query a location by location name: `curl -X GET http://localhost:4000/api/des
 - send parameters: destinationName, destinationDescription, whyVisit, destinationImage
 - returns created destination with id and empty popularTrips property
 
-`curl -X POST -d "destinationName=San Francisco, CA&destinationDescription=a cool city&whyVisit=there is a lot of historical sites!&destinationImage=http://lorempixel.com/400/200/" http://localhost:4000/api/destination`
+`curl -X POST -d "destinationName=San Francisco, CA&destinationDescription=a cool city&whyVisit=there is a lot of historical sites&destinationImage=http://lorempixel.com/400/200/" http://localhost:4000/api/destination`
 
 ### PUT /api/destination/:destinationId
 - URL encoded PUT request
@@ -71,24 +71,35 @@ to query a location by location name: `curl -X GET http://localhost:4000/api/des
 
 ### POST /api/trip/:userId
 - URL encoded POST request
-- send object with all trip information key value pairs
+- send object with all trip information key value pairs: MUST have destination
 - Creates trip in DB and relationship between user and trip
+
+`curl -X POST -d "title=Go to the ferry building&summary=meet at 5 pm and go to the ferry building&details=go to the ferry building&destination=San Francisco, CA" http://localhost:4000/api/trip/32`
 
 ### PUT /api/trip/:tripId
 - URL encoded PUT request
 - send object with all trip information that needs to be updated
 - Updates trip information base
 
+`curl -X PUT -d "title=hang out with me" http://localhost:4000/api/trip/51`
+
 ### PUT /api/trip/:tripId <?voteType=UPVOTE or DOWNVOTE>
 - send userId
 - Create voteType relationship between user and tripId 
 
+`curl -X PUT -d "userId=8" http://localhost:4000/api/trip/51/?voteType=UPVOTE`
+
 ### DELETE /api/trip/:tripId
 - deletes trip
+
+`curl -X DELETE http://localhost:4000/api/trip/25`
+** IT WORKS
 
 ## Inquiries
 ### GET /api/inquiry/:userId
 - send user Id and gets back all users' inquiries
+
+`curl -X GET http://localhost:4000/api/inquiry/8`
 
 ### POST /api/inquiry/:trippianId
 - URL encoded POST request
