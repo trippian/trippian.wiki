@@ -108,13 +108,19 @@ to query a location by location name: `curl -X GET http://localhost:4000/api/des
 
 `curl -X POST -d "userId=32&subject=hi" http://localhost:4000/api/inquiry/8`
 
-### PUT /api/inquiry/:inquiryId <?accept=true> <?accept=false>
+### PUT /api/inquiry/:inquiryId <?cat=accept>
 - URL encoded PUT request
 - send object with all update parameters
-- if accept=true is passed it, user can accept the inquiry
+- if cat=accept is passed it, we will delete the inquiry and create a toured relationship
+
+just for updating an existing inquiry: `curl -X PUT -d "numberOfPeople=4&startTime=123456" http://localhost:4000/inquiry/40`
+
+for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?cat=accept`
 
 ### DELETE /api/inquiry/:inquiryId
-- delete inquiry
-- called when trippee cancels the inquiry
+- delete inquiry when trippian declines an inquiry
+- also called when trippee cancels the inquiry
+
+`curl -X DELETE http://localhost:4000/inquiry/40`
 
 ## User Ratings
