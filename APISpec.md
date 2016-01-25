@@ -106,6 +106,8 @@ to query a location by location name: `curl -X GET http://localhost:4000/api/des
 - object MUST have the userId for the trippee making an inquiry
 - send object with all inquiry information
 
+`curl -X POST -d "userId=32&subject=hi" http://localhost:4000/api/inquiry/8`
+
 ### PUT /api/inquiry/:inquiryId <?accept=true> <?accept=false>
 - URL encoded PUT request
 - send object with all update parameters
