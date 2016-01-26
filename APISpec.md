@@ -134,4 +134,5 @@ for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?c
 - URL encoded post request where userId is the user that is going to be rated and the rater is the user who is trying to write a rating
 
 `curl -X POST -d "rating=5&review=He was a very cool guy" http://localhost:4000/api/8?rater=32`
+
 ** This only works when users have gone on a trip together
