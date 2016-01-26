@@ -124,3 +124,14 @@ for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?c
 `curl -X DELETE http://localhost:4000/inquiry/40`
 
 ## User Ratings
+
+### GET /api/rating/:userId
+- gets back all ratings for the user you pass in
+
+`curl -X GET /api/rating/8`
+
+### POST /api/rating/:userId?rater=<rater-id>
+- URL encoded post request where userId is the user that is going to be rated and the rater is the user who is trying to write a rating
+
+`curl -X POST -d "rating=5&review=He was a very cool guy" http://localhost:4000/api/8?rater=32`
+** This only works when users have gone on a trip together
