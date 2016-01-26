@@ -136,3 +136,11 @@ for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?c
 `curl -X POST -d "rating=5&review=He was a very cool guy" http://localhost:4000/api/8?rater=32`
 
 ** This only works when users have gone on a trip together
+
+## ADMIN ROUTES
+
+### GET /api/destination
+### GET /api/trippian
+### GET /api/user
+### GET /api/trip
+### GET /api/inquiry
