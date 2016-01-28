@@ -103,10 +103,10 @@ to query a location by location name: `curl -X GET http://localhost:4000/api/des
 
 ### POST /api/inquiry/:trippianId
 - URL encoded POST request
-- object MUST have the userId for the trippee making an inquiry
+- object MUST have the senderId for the user making the inquiry
 - send object with all inquiry information
 
-`curl -X POST -d "userId=32&subject=hi" http://localhost:4000/api/inquiry/8`
+`curl -X POST -d "senderId=32&subject=hi" http://localhost:4000/api/inquiry/8`
 
 ### PUT /api/inquiry/:inquiryId <?cat=accept>
 - URL encoded PUT request
