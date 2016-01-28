@@ -144,3 +144,5 @@ for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?c
 ### GET /api/user
 ### GET /api/trip
 ### GET /api/inquiry
+### POST /api/user 
+- creates user with all properties in req.body
