@@ -137,12 +137,33 @@ for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?c
 
 ** This only works when users have gone on a trip together
 
+## Saved Trips
+
+### POST /api/savedTrip/:userId?tripId=<tripId>
+- This route is for when a user wants to save or "favorite" a trip
+- There is no get route for savedTrips because we will add it as a property in the /api/user/:userId route
+
 ## ADMIN ROUTES
 
 ### GET /api/destination
+- Gets all destinations
+
 ### GET /api/trippian
+- Gets all users that have a property trippian that equates to true
+
 ### GET /api/user
+- Gets every user in our database
+
 ### GET /api/trip
+- Gets all user created trips 
+
 ### GET /api/inquiry
+- Gets all inquiries between users
+
 ### POST /api/user 
 - creates user with all properties in req.body
+- ** FOR TESTING
+
+### DELETE /api/rating/:ratingId
+- deletes rating given it's id
+- ** Only an admin route: this is not available to users
