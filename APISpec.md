@@ -141,7 +141,12 @@ for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?c
 
 ### POST /api/savedTrip/:userId?tripId=<tripId>
 - This route is for when a user wants to save or "favorite" a trip
-- There is no get route for savedTrips because we will add it as a property in the /api/user/:userId route
+- There is no get route for savedTrips because we will add it as a property in the /api/dashboard/:userId route
+
+## DASHBOARD
+
+### GET /api/dashboard/:userId
+- This route will get back all information needed in a user dashboard
 
 ## ADMIN ROUTES
 
