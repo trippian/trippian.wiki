@@ -139,9 +139,13 @@ for a user to accept an inquiry: `curl -X PUT http://localhost:4000/inquiry/40?c
 
 ## Saved Trips
 
-### POST /api/savedTrip/:userId?tripId=<tripId>
+### POST /api/saveTrip/:userId?tripId=<tripId>
 - This route is for when a user wants to save or "favorite" a trip
 - There is no get route for savedTrips because we will add it as a property in the /api/dashboard/:userId route
+
+### DELETE /api/saveTrip/:savedId
+- This route is for deleting saved trips. 
+- must pass in the id of the saved relationship
 
 ## DASHBOARD
 
