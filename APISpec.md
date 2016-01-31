@@ -1,5 +1,8 @@
 # Trippian API Specifications
 
+## File Upload
+### GET /signS3?filePath=<>&name=<>&type=<>
+
 ## Users
 ### GET /api/user/:userId
 - returns trippian/trippee profile information
