@@ -67,8 +67,9 @@ to query a location by location name: `curl -X GET http://localhost:4000/api/des
 
 ## Trips
 
-### GET /api/trip/:tripId
+### GET /api/trip/:tripId <?includeUserInfo=true>
 - returns all trip information with associated user Info
+- if ?includeUserInfo=true, we nest the user object in the trip api
 
 `curl -X GET http://localhost:4000/api/trip/40`
 
