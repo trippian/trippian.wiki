@@ -1,5 +1,3 @@
-# Contribution Guide
-
 ## Git Workflow: Forking/Rebase Workflow
 
 For this project, we will be using a forking workflow. This entails a master branch, development branch, and forking of
